@@ -4,7 +4,7 @@ Working repository for running macroeconomic policy simulations with the Federal
 
 ## Quickstart
 
-The repository uses a local Python 3.11 virtual environment (`.venv`) managed with `uv` and vendored `pyfrbus 1.1.1`.
+The repository uses a thin `--system-site-packages` Python 3.13 virtual environment (`.venv`) managed with `uv` that shares your system scientific packages (`pandas`, `scipy`, `numpy`, `matplotlib`, `lxml`, `networkx`, `requests`) and isolates only `sympy==1.3`, `symengine`, `multiprocess`, and vendored `pyfrbus 1.1.1`.
 
 ```bash
 # Run an existing scenario and build its HTML memo
@@ -23,8 +23,9 @@ The repository uses a local Python 3.11 virtual environment (`.venv`) managed wi
 If setting up from a fresh clone:
 
 ```bash
-uv venv --python 3.11 .venv
-uv pip install --python .venv/bin/python -e ./pyfrbus
+uv venv --python python3 --system-site-packages .venv
+uv pip install --python .venv/bin/python symengine "sympy==1.3" multiprocess
+uv pip install --python .venv/bin/python --no-deps -e ./pyfrbus
 ```
 
 ## Active Data Vintage

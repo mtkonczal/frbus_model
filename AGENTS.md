@@ -14,7 +14,7 @@ Write in crisp, authoritative **FOMC / Tealbook staff memo style**:
 
 ## Environment & Repository Layout
 
-- **Python interpreter (always use this):** `.venv/bin/python` (Python 3.11 with editable `pyfrbus 1.1.1`, `pandas 2.3.x`, `sympy 1.3`, `symengine`, `scipy`, `matplotlib`).
+- **Python interpreter (always use this):** `.venv/bin/python` (thin `--system-site-packages` Python 3.13 venv sharing global `pandas 2.3.x`, `scipy`, `numpy`, `matplotlib`, `lxml`, `networkx`, `requests`, and isolating only `sympy 1.3`, `symengine`, `multiprocess`, and editable `pyfrbus 1.1.1`).
 - **Model XML:** `pyfrbus/models/model.xml`
 - **Active Fed data:** `data/LONGBASE.TXT`, `data/HISTDATA.TXT`, `data/VINTAGE.json`
 - **Shared utilities:**
