@@ -1,0 +1,17 @@
+# Python & virtualenvs
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+pyfrbus/pyfrbus.egg-info/
+
+# Cached model outputs (re-runnable via run_scenario.py; keep CSVs & figures tracked)
+*.pkl
+
+# OS & editor artifacts
+.DS_Store
+.ipynb_checkpoints/
+tmp/

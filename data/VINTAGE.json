@@ -1,0 +1,71 @@
+{
+  "vintage_label": "2026-10",
+  "release_notes": "Federal Reserve FRB/US data-only package (Oct 6, 2026 build; posted Nov 4, 2026; history through 2026Q2)",
+  "source_url": "https://www.federalreserve.gov/econres/us-models-python.htm",
+  "data_package_url": "https://www.federalreserve.gov/econres/files/data_only_package.zip",
+  "pyfrbus_version": "1.1.1",
+  "checked_utc": "2026-12-06T23:57:14Z",
+  "remote_headers": {
+    "status": 200,
+    "last_modified": "Wed, 04 Nov 2026 15:52:37 GMT",
+    "etag": "\"4239684746cdd1:0\"",
+    "content_length": "4002255"
+  },
+  "histdata_start": "1968Q1",
+  "histdata_end": "2026Q2",
+  "histdata_rows": 234,
+  "histdata_cols": 365,
+  "histdata_sha256": "7ca97bfedce0328dd4895fb64b0fa40a7427bdb5f86c19fa067f841bf000b978",
+  "longbase_start": "1962Q1",
+  "longbase_end": "2176Q3",
+  "longbase_rows": 859,
+  "longbase_cols": 366,
+  "longbase_sha256": "c023c739f4179a70ca0ede84996539f8d2bf72170b9cc301afc89b95d2271a9e",
+  "baseline_snapshot": {
+    "2026Q2": {
+      "XGDP": 24408.011,
+      "XGDPN": 32563.03,
+      "LUR": 4.2744,
+      "RFF": 3.6313,
+      "RG10": 4.4835,
+      "PCXFE": 129.72,
+      "GFDBTNP": 31511.915
+    },
+    "2026Q4": {
+      "XGDP": 24680.365,
+      "XGDPN": 33478.0746,
+      "LUR": 4.1,
+      "RFF": 4.0504,
+      "RG10": 4.4753,
+      "PCXFE": 131.7637,
+      "GFDBTNP": 32439.5674
+    },
+    "2027Q4": {
+      "XGDP": 25272.6938,
+      "XGDPN": 35176.4227,
+      "LUR": 4.1,
+      "RFF": 4.1155,
+      "RG10": 4.404,
+      "PCXFE": 135.0577,
+      "GFDBTNP": 34501.8636
+    },
+    "2030Q4": {
+      "XGDP": 26916.9773,
+      "XGDPN": 39406.6945,
+      "LUR": 4.13,
+      "RFF": 3.433,
+      "RG10": 4.2344,
+      "PCXFE": 143.6,
+      "GFDBTNP": 40164.0457
+    },
+    "2036Q4": {
+      "XGDP": 30355.7413,
+      "XGDPN": 49631.0387,
+      "LUR": 4.1917,
+      "RFF": 3.2047,
+      "RG10": 4.1995,
+      "PCXFE": 161.7168,
+      "GFDBTNP": 47991.5813
+    }
+  }
+}
