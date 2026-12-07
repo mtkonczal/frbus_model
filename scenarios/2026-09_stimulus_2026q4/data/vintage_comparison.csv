@@ -1,0 +1,21 @@
+Mode,Metric,Jul 2026 Vintage,Oct 2026 Vintage,Diff (Oct - Jul)
+VAR,"Baseline 4-qtr GDP growth, 2026Q4 (%)",2.23,2.3,0.07
+MCE,"Baseline 4-qtr GDP growth, 2026Q4 (%)",2.23,2.3,0.07
+VAR,"Baseline unemployment rate, 2026Q4 (%)",4.3,4.1,-0.2
+MCE,"Baseline unemployment rate, 2026Q4 (%)",4.3,4.1,-0.2
+VAR,"Baseline federal funds rate, 2026Q4 (%)",3.8,4.05,0.25
+MCE,"Baseline federal funds rate, 2026Q4 (%)",3.8,4.05,0.25
+VAR,Peak real GDP level effect (% dev.),3.27,3.28,0.01
+MCE,Peak real GDP level effect (% dev.),3.27,3.28,0.01
+VAR,Same-quarter fiscal multiplier,0.23,0.23,0.0
+MCE,Same-quarter fiscal multiplier,0.23,0.23,0.0
+VAR,8-quarter cumulative fiscal multiplier,0.27,0.27,0.0
+MCE,8-quarter cumulative fiscal multiplier,0.29,0.3,0.01
+VAR,"Peak unemployment drop, Taylor rule (pp)",-1.4,-1.41,-0.01
+MCE,"Peak unemployment drop, Taylor rule (pp)",-1.4,-1.41,-0.01
+VAR,"Peak unemployment drop, Fed holds (pp)",-1.4,-1.41,-0.01
+MCE,"Peak unemployment drop, Fed holds (pp)",-1.41,-1.42,-0.01
+VAR,"Peak 4-qtr core PCE dev., Taylor rule (pp)",0.03,0.03,0.0
+MCE,"Peak 4-qtr core PCE dev., Taylor rule (pp)",0.0,0.0,0.0
+VAR,"Peak federal funds rate hike, rule (pp)",0.49,0.49,0.0
+MCE,"Peak federal funds rate hike, rule (pp)",0.49,0.49,0.0

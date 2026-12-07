@@ -1,0 +1,34 @@
+{
+  "latest_date": "2026-11-13",
+  "latest_10y": 5.15,
+  "1y": {
+    "weeks": 53,
+    "sd_weekly_change_bp": 9.6,
+    "mean_abs_weekly_change_bp": 7.8,
+    "share_weeks_abs_gt_14bp": 0.151,
+    "sd_13wk_change_bp": 23.1,
+    "level_high": 5.31,
+    "level_low": 3.97,
+    "range_bp": 134.0
+  },
+  "2y": {
+    "weeks": 105,
+    "sd_weekly_change_bp": 10.9,
+    "mean_abs_weekly_change_bp": 8.2,
+    "share_weeks_abs_gt_14bp": 0.162,
+    "sd_13wk_change_bp": 30.8,
+    "level_high": 5.31,
+    "level_low": 3.97,
+    "range_bp": 134.0
+  },
+  "10y": {
+    "weeks": 522,
+    "sd_weekly_change_bp": 11.4,
+    "mean_abs_weekly_change_bp": 8.6,
+    "share_weeks_abs_gt_14bp": 0.19,
+    "sd_13wk_change_bp": 43.6,
+    "level_high": 5.31,
+    "level_low": 0.52,
+    "range_bp": 479.0
+  }
+}

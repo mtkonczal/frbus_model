@@ -1,0 +1,20 @@
+Vintage: 2026-10 (2026Q2)
+[VAR] main         0.2s | ex-ante $2,000B | ex-post primary $1,460B | ex-post total $2,250B | debt/GDP 2036Q4 -4.19pp | min rff 3.01% (2036Q4) | path 2027Q1 $164B, 2036Q4 $240B
+[VAR] main_hold    0.2s | ex-ante $2,000B | ex-post primary $1,386B | ex-post total $2,040B | debt/GDP 2036Q4 -3.68pp | min rff 3.01% (2032Q3) | path 2027Q1 $164B, 2036Q4 $240B
+[VAR] phase3       0.2s | ex-ante $2,000B | ex-post primary $1,453B | ex-post total $2,148B | debt/GDP 2036Q4 -3.98pp | min rff 2.99% (2036Q4) | path 2027Q1 $15B, 2036Q4 $272B
+[VAR] backload     0.2s | ex-ante $2,000B | ex-post primary $1,438B | ex-post total $1,955B | debt/GDP 2036Q4 -3.42pp | min rff 2.85% (2036Q4) | path 2027Q1 $8B, 2036Q4 $441B
+[VAR] frontload    0.2s | ex-ante $2,000B | ex-post primary $1,471B | ex-post total $2,420B | debt/GDP 2036Q4 -4.63pp | min rff 3.09% (2032Q4) | path 2027Q1 $254B, 2036Q4 $124B
+[VAR] allspend     0.2s | ex-ante $2,000B | ex-post primary $1,328B | ex-post total $2,266B | debt/GDP 2036Q4 -4.14pp | min rff 2.97% (2036Q4) | path 2027Q1 $164B, 2036Q4 $240B
+[VAR] alltax       0.2s | ex-ante $2,000B | ex-post primary $1,574B | ex-post total $2,233B | debt/GDP 2036Q4 -4.23pp | min rff 3.03% (2036Q4) | path 2027Q1 $164B, 2036Q4 $240B
+[VAR] transfers    0.2s | ex-ante $2,000B | ex-post primary $1,535B | ex-post total $2,223B | debt/GDP 2036Q4 -4.18pp | min rff 3.02% (2036Q4) | path 2027Q1 $164B, 2036Q4 $240B
+[VAR] corp         0.2s | ex-ante $2,000B | ex-post primary $1,410B | ex-post total $2,175B | debt/GDP 2036Q4 -4.07pp | min rff 3.03% (2036Q4) | path 2027Q1 $164B, 2036Q4 $240B
+[MCE] main        16.8s | ex-ante $2,000B | ex-post primary $1,835B | ex-post total $2,731B | debt/GDP 2036Q4 -4.90pp | min rff 3.05% (2036Q4) | path 2027Q1 $164B, 2036Q4 $240B
+[MCE] main_hold   17.7s | ex-ante $2,000B | ex-post primary $1,812B | ex-post total $2,577B | debt/GDP 2036Q4 -4.55pp | min rff 3.06% (2036Q4) | path 2027Q1 $164B, 2036Q4 $240B
+[MCE] phase3      17.8s | ex-ante $2,000B | ex-post primary $1,902B | ex-post total $2,698B | debt/GDP 2036Q4 -4.85pp | min rff 3.04% (2036Q4) | path 2027Q1 $15B, 2036Q4 $272B
+[MCE] backload    48.2s | ex-ante $2,000B | ex-post primary $2,117B | ex-post total $2,717B | debt/GDP 2036Q4 -4.98pp | min rff 3.03% (2036Q4) | path 2027Q1 $8B, 2036Q4 $441B
+[MCE] frontload   16.7s | ex-ante $2,000B | ex-post primary $1,674B | ex-post total $2,744B | debt/GDP 2036Q4 -4.86pp | min rff 3.03% (2034Q1) | path 2027Q1 $254B, 2036Q4 $124B
+[MCE] allspend    17.6s | ex-ante $2,000B | ex-post primary $1,739B | ex-post total $2,820B | debt/GDP 2036Q4 -4.85pp | min rff 3.00% (2036Q4) | path 2027Q1 $164B, 2036Q4 $240B
+[MCE] alltax      15.9s | ex-ante $2,000B | ex-post primary $1,923B | ex-post total $2,653B | debt/GDP 2036Q4 -4.95pp | min rff 3.09% (2036Q4) | path 2027Q1 $164B, 2036Q4 $240B
+[MCE] transfers   16.7s | ex-ante $2,000B | ex-post primary $1,910B | ex-post total $2,679B | debt/GDP 2036Q4 -4.95pp | min rff 3.08% (2036Q4) | path 2027Q1 $164B, 2036Q4 $240B
+[MCE] corp        17.3s | ex-ante $2,000B | ex-post primary $1,743B | ex-post total $2,598B | debt/GDP 2036Q4 -4.67pp | min rff 3.06% (2036Q4) | path 2027Q1 $164B, 2036Q4 $240B
+[VAR_rstar] main         0.2s | ex-ante $2,000B | ex-post primary $1,629B | ex-post total $2,589B | debt/GDP 2036Q4 -5.10pp | min rff 2.97% (2036Q4) | path 2027Q1 $164B, 2036Q4 $240B

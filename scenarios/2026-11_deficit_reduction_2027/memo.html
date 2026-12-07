@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FRB/US Scenario: A $2 Trillion, 10-Year Deficit Reduction Plan Starting 2027Q1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #ffffff;
+      --wash: #f2f6f6;
+      --tint: #e3f0f1;
+      --ink: #16191d;
+      --muted: #4e5c5e;
+      --rule: #d2dfe0;
+      --accent: #0f5c66;
+      --amber: #d55e00;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Libre Caslon Text", Georgia, serif;
+      font-size: 16px;
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 2.25rem 1.5rem 3.5rem;
+    }
+
+    .measure {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .breakout {
+      max-width: 940px;
+      margin: 1.4rem auto;
+    }
+
+    .memo-header {
+      max-width: 680px;
+      margin: 0 auto 1.6rem;
+      padding-bottom: 1.1rem;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .accent-bar {
+      width: 28px;
+      height: 3px;
+      background: var(--accent);
+      margin-bottom: 0.55rem;
+    }
+
+    .memo-kicker {
+      font-family: "Jost", Helvetica, Arial, sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 0.3rem;
+    }
+
+    h1 {
+      font-family: "Newsreader", Georgia, serif;
+      font-weight: 600;
+      font-size: 1.85rem;
+      line-height: 1.18;
+      margin: 0 0 0.45rem;
+      color: var(--ink);
+    }
+
+    .subtitle {
+      font-family: "Jost", Helvetica, Arial, sans-serif;
+      font-size: 1.02rem;
+      font-weight: 400;
+      color: var(--muted);
+      margin: 0 0 0.9rem;
+      line-height: 1.38;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.35rem 1.5rem;
+      font-family: "Jost", Helvetica, Arial, sans-serif;
+      font-size: 0.84rem;
+      color: var(--muted);
+      background: var(--wash);
+      padding: 0.65rem 0.9rem;
+    }
+
+    .meta-grid strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .memo-nav {
+      max-width: 680px;
+      margin: 0 auto 1.5rem;
+      font-family: "Jost", Helvetica, Arial, sans-serif;
+      font-size: 0.85rem;
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .memo-nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .memo-nav a:hover {
+      text-decoration: underline;
+    }
+
+    h2 {
+      font-family: "Newsreader", Georgia, serif;
+      font-weight: 600;
+      font-size: 1.32rem;
+      line-height: 1.25;
+      margin: 1.75rem 0 0.6rem;
+      color: var(--ink);
+    }
+
+    h3 {
+      font-family: "Jost", Helvetica, Arial, sans-serif;
+      font-weight: 600;
+      font-size: 1.02rem;
+      margin: 1.25rem 0 0.4rem;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 0.9rem;
+    }
+
+    p strong {
+      color: var(--ink);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86em;
+      background: var(--wash);
+      padding: 0.08rem 0.28rem;
+    }
+
+    .callout {
+      background: var(--wash);
+      border-left: 3px solid var(--accent);
+      padding: 0.85rem 1rem;
+      margin: 1.1rem 0;
+      font-size: 0.95rem;
+    }
+
+    .section-break {
+      max-width: 940px;
+      margin: 2.5rem auto 1.2rem;
+      padding-top: 1.25rem;
+      border-top: 2px solid var(--ink);
+    }
+
+    .section-break h2 {
+      margin-top: 0;
+    }
+
+    .section-lead {
+      font-family: "Jost", Helvetica, Arial, sans-serif;
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin: 0 0 1.2rem;
+      max-width: 680px;
+    }
+
+    .charts-grid {
+      max-width: 940px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.4rem 1.4rem;
+    }
+
+    .chart-fig {
+      margin: 0;
+      background: var(--surface);
+    }
+
+    .chart-fig.wide {
+      grid-column: 1 / -1;
+    }
+
+    .chart-fig img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--rule);
+    }
+
+    .chart-fig figcaption {
+      font-family: "Jost", Helvetica, Arial, sans-serif;
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-top: 0.42rem;
+      line-height: 1.38;
+    }
+
+    .table-wrap {
+      margin: 1.25rem auto;
+      overflow-x: auto;
+    }
+
+    .table-header {
+      margin-bottom: 0.45rem;
+    }
+
+    .table-title {
+      font-family: "Jost", Helvetica, Arial, sans-serif;
+      font-weight: 600;
+      font-size: 0.98rem;
+      color: var(--ink);
+    }
+
+    .table-subtitle {
+      font-family: "Jost", Helvetica, Arial, sans-serif;
+      font-size: 0.83rem;
+      color: var(--muted);
+      margin-top: 0.1rem;
+    }
+
+    table.booktabs {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: "Jost", Helvetica, Arial, sans-serif;
+      font-size: 0.86rem;
+      font-variant-numeric: tabular-nums;
+      border-top: 2px solid var(--ink);
+      border-bottom: 2px solid var(--ink);
+    }
+
+    table.booktabs th {
+      text-align: left;
+      font-weight: 600;
+      color: var(--ink);
+      padding: 0.42rem 0.45rem;
+      border-bottom: 1.5px solid var(--ink);
+      vertical-align: bottom;
+      line-height: 1.25;
+    }
+
+    table.booktabs td {
+      padding: 0.34rem 0.45rem;
+      border-bottom: 1px solid var(--rule);
+      color: var(--ink);
+      vertical-align: top;
+    }
+
+    table.booktabs tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    table.booktabs tr.highlight td {
+      background: var(--wash);
+      font-weight: 500;
+    }
+
+    table.booktabs th.num,
+    table.booktabs td.num {
+      text-align: right;
+    }
+
+    .table-note {
+      font-family: "Jost", Helvetica, Arial, sans-serif;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 0.35rem;
+      line-height: 1.35;
+    }
+
+    .file-link {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.84em;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .file-link:hover {
+      text-decoration: underline;
+    }
+
+    footer.memo-footer {
+      max-width: 940px;
+      margin: 2.5rem auto 0;
+      padding-top: 0.8rem;
+      border-top: 1px solid var(--rule);
+      font-family: "Jost", Helvetica, Arial, sans-serif;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 720px) {
+      .meta-grid { grid-template-columns: 1fr; }
+      .charts-grid { grid-template-columns: 1fr; }
+      .page { padding: 1.25rem 1rem 2.5rem; }
+    }
+
+    @media print {
+      @page {
+        size: letter;
+        margin: 0.52in;
+      }
+      html, body {
+        font-size: 10pt;
+        line-height: 1.42;
+      }
+      .page {
+        max-width: 100%;
+        padding: 0;
+      }
+      .measure, .memo-header, .breakout, .section-break, .charts-grid, footer.memo-footer {
+        max-width: 100%;
+      }
+      .memo-nav { display: none; }
+      .section-break {
+        break-before: page;
+        margin-top: 0;
+      }
+      .chart-fig, .table-wrap, .callout {
+        break-inside: avoid;
+      }
+      .charts-grid {
+        gap: 0.9rem;
+      }
+      table.booktabs {
+        font-size: 8.5pt;
+      }
+      a { color: var(--ink); text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="memo-header">
+      <div class="accent-bar"></div>
+      <div class="memo-kicker">FRB/US Policy Simulation Memorandum</div>
+      <h1>FRB/US Scenario: A $2 Trillion, 10-Year Deficit Reduction Plan Starting 2027Q1</h1>
+      <p class="subtitle">Macroeconomic, monetary-policy, and 10-year Treasury yield effects across pacing and composition variants</p>
+      <div class="meta-grid">
+        <div><strong>Date:</strong> 2026-12-06 (replicated from 2026-11)</div>
+        <div><strong>Data vintage:</strong> 2026-10 (history through 2026Q2)</div>
+        <div><strong>Model setup:</strong> pyfrbus 1.1.1; VAR &amp; MCE (mcap+wp, 60-yr); dfpex=1</div>
+        <div><strong>Scenario directory:</strong> <code>scenarios/2026-11_deficit_reduction_2027</code></div>
+      </div>
+    </header>
+
+    <nav class="memo-nav" aria-label="Document sections">
+      <a href="#memo">Memo</a>
+      <a href="#charts">Charts</a>
+      <a href="#data-package">Data package</a>
+    </nav>
+
+    <article id="memo">
+      
+    <div class="measure">
+      <div class="callout">
+        <strong>Bottom line.</strong> A permanent $2 trillion ex-ante deficit reduction over 2027–2036 acts as a mild, manageable drag that monetary policy largely offsets. In the main case (50/50 purchases and personal taxes, even pacing), real GDP troughs at -0.29% (VAR) to -0.18% (MCE) below baseline in 2027, unemployment peaks +0.16pp (VAR) to +0.08pp (MCE) higher (342,000 to 166,000 fewer jobs), and core PCE inflation dips at most 0.03–0.08pp. The Taylor rule cuts the funds rate 23bp (VAR) to 16bp (MCE), lowering 2036 debt/GDP by 4.2–4.9pp.
+      </div>
+
+      <p><strong>The plan and fiscal closure.</strong> We score $2 trillion of static deficit reduction over 2027Q1–2036Q4, scaled to nominal baseline GDP (roughly 0.5% of GDP per year under even pacing, $164B SAAR in 2027Q1 rising to $240B SAAR in 2036Q4) and held permanent at its 2036Q4 GDP share thereafter. The baseline <code>LONGBASE</code> database embeds a debt-stabilizing personal tax rule (<code>dfpdbt=1</code>) that would automatically cut taxes to offset deficit reduction. We replace it with exogenous personal tax rates pinned to the baseline path (<code>dfpex=1</code>, <code>trptx=trpt</code>) so fiscal tightening sticks. Under MCE (<code>mce="mcap+wp"</code>, 60-year horizon, <code>drstar=1</code> after 10 years), agents observe the enacted policy in 2026Q3 ahead of its 2027Q1 start.</p>
+
+      <p><strong>Output, employment, and the monetary offset.</strong> Near-term drag is front-loaded because federal purchases hit aggregate demand dollar-for-dollar. Under VAR expectations, output bottoms out at -0.29% in 2027Q3; under MCE, lower expected short rates lift equity and bond prices upon enactment, shrinking the trough by nearly 40% to -0.18% and returning GDP to baseline by 2031. Under VAR with fixed <code>r*</code>, a -0.13% output gap lingers in 2036; enabling <code>r*</code> learning (<code>drstar=1</code>) closes that long-run gap (+0.05% by 2036Q4). Inflation effects are negligible throughout because FRB/US combines a flat wage Phillips curve with anchored long-run expectations. The decisive swing factor is monetary policy: when the Fed holds the funds rate at baseline through 2028, the VAR trough deepens to -0.46% of GDP with +0.26pp higher unemployment (565,000 jobs lost).</p>
+
+      <p><strong>Design matters more than headline size.</strong> Tax- and transfer-heavy mixes cost roughly one-third as much output as spending cuts: VAR troughs are -0.17% for all personal taxes and -0.18% for transfers plus taxes, versus -0.48% for all federal purchases. Front-loading the $2T deepens the 2027 VAR trough to -0.45%. Under MCE, a 10-year back-loaded ramp is mildly expansionary early (+0.19% peak GDP before 2031), because anticipated future rate cuts lower long yields before the fiscal tightening arrives.</p>
+
+      <p><strong>The 10-year Treasury yield: model channel, market noise, and literature.</strong> In FRB/US, long rates fall through lower expected policy rates rather than direct debt-supply crowding out. In the main case, the 10-year yield drops 3bp (VAR) to 15bp (MCE) in 2027Q4, 10–17bp in 2030Q4, and 14–24bp by 2036Q4; across all core scenarios the 2036Q4 decline spans 11–34bp (and -20bp to +2bp in 2027Q4). Against Treasury market volatility (weekly Friday changes have an 11.4bp standard deviation over the past decade and 19% of weeks move more than 14bp), the near-term impact sits inside ordinary weekly noise. Still, lower borrowing costs on a smaller debt stock help lift ex-post 10-year savings (including interest) to $2,250B (VAR) and $2,731B (MCE). Expressed per 1pp of 2036 debt/GDP, the main case delivers 3.4–4.9bp (full range 2.5–6.9bp), matching Laubach (2009) and Engen &amp; Hubbard (2004) and sitting modestly above CBO's ~2–3bp rule, though through monetary offset rather than crowding out.</p>
+
+      <p><strong>Vintage check (October 2026 vs. July 2026) and caveats.</strong> Re-running all 19 simulations on the October 2026 vintage shifts the baseline funds rate up +25bp to +49bp in 2026–2027 and trims baseline unemployment by 0.20pp, yet scenario deviations replicate tightly: max absolute difference across all 19 scenarios is 0.009pp on trough GDP and 0.5bp on 2036Q4 10-year yields. Key caveats: (1) <code>LONGBASE</code> is not CBO current law; (2) personal tax hikes act strictly via average tax rates with no marginal labor-supply distortion; (3) the simulated funds rate stays above 2.85% in every scenario so the ELB never binds; and (4) FRB/US has no independent sovereign term-premium channel from debt supply beyond the expected output gap.</p>
+    </div>
+
+    <div class="breakout">
+      <div class="table-wrap">
+<div class="table-header">
+<div class="accent-bar"></div>
+<div class="table-title">Headline Macroeconomic Effects Across Nine Scenarios (2027–2036)</div>
+<div class="table-subtitle">Deviations from baseline; range spans pacing, composition, and Fed-hold variants</div>
+</div>
+<table class="booktabs">
+<thead><tr>
+<th>Metric</th>
+<th class="num">VAR Main</th>
+<th class="num">VAR Range</th>
+<th class="num">MCE Main</th>
+<th class="num">MCE Range</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Real GDP, trough (%)</td>
+<td class="num">-0.29</td>
+<td class="num">-0.48 to -0.17</td>
+<td class="num">-0.18</td>
+<td class="num">-0.37 to 0.00</td>
+</tr>
+<tr>
+<td>Unemployment rate, peak (pp)</td>
+<td class="num">+0.16</td>
+<td class="num">+0.11 to +0.26</td>
+<td class="num">+0.08</td>
+<td class="num">+0.02 to +0.17</td>
+</tr>
+<tr>
+<td>Civilian employment, trough (k jobs)</td>
+<td class="num">-342</td>
+<td class="num">-574 to -253</td>
+<td class="num">-166</td>
+<td class="num">-338 to -41</td>
+</tr>
+<tr>
+<td>Core PCE inflation (4-qtr), max drop (pp)</td>
+<td class="num">-0.03</td>
+<td class="num">-0.04 to -0.03</td>
+<td class="num">-0.08</td>
+<td class="num">-0.10 to -0.06</td>
+</tr>
+<tr>
+<td>Federal funds rate, trough (bp)</td>
+<td class="num">-23</td>
+<td class="num">-35 to -17</td>
+<td class="num">-16</td>
+<td class="num">-28 to -11</td>
+</tr>
+<tr>
+<td>10-year Treasury yield, 2027Q4 (bp)</td>
+<td class="num">-3</td>
+<td class="num">-4 to 2</td>
+<td class="num">-15</td>
+<td class="num">-20 to -10</td>
+</tr>
+<tr>
+<td>10-year Treasury yield, 2036Q4 (bp)</td>
+<td class="num">-14</td>
+<td class="num">-19 to -11</td>
+<td class="num">-24</td>
+<td class="num">-34 to -18</td>
+</tr>
+<tr>
+<td>Debt held by public, 2036Q4 (pp of GDP)</td>
+<td class="num">-4.19</td>
+<td class="num">-4.63 to -3.42</td>
+<td class="num">-4.90</td>
+<td class="num">-4.98 to -4.55</td>
+</tr>
+</tbody></table>
+</div>
+    </div>
+    
+    </article>
+
+    <section id="charts" class="section-break">
+      <h2>Charts</h2>
+      <p class="section-lead">Deviations from the baseline projection unless labeled as levels. Palette follows the Working Questions Deep Teal and Amber standard.</p>
+      <div class="charts-grid">
+        <figure class="chart-fig wide"><img src="figures/01_main_dashboard.png" alt="Main scenario (50/50 purchases and personal tax, even pacing) under VAR and MCE, plus Fed-holds-through-2028 counterfactuals." loading="lazy" /><figcaption>Main scenario (50/50 purchases and personal tax, even pacing) under VAR and MCE, plus Fed-holds-through-2028 counterfactuals.</figcaption></figure>
+<figure class="chart-fig wide"><img src="figures/02_pacing.png" alt="Pacing sensitivity across identical $2T 10-year totals under VAR (left) and MCE (right)." loading="lazy" /><figcaption>Pacing sensitivity across identical $2T 10-year totals under VAR (left) and MCE (right).</figcaption></figure>
+<figure class="chart-fig wide"><img src="figures/03_composition.png" alt="Composition sensitivity across spending, transfers, personal tax, and corporate tax mixes." loading="lazy" /><figcaption>Composition sensitivity across spending, transfers, personal tax, and corporate tax mixes.</figcaption></figure>
+<figure class="chart-fig wide"><img src="figures/04_fiscal_paths.png" alt="Ex-post federal deficit and debt held by the public relative to baseline (% of GDP)." loading="lazy" /><figcaption>Ex-post federal deficit and debt held by the public relative to baseline (% of GDP).</figcaption></figure>
+<figure class="chart-fig wide"><img src="figures/05_ten_year_range.png" alt="10-year Treasury yield deviation in 2027Q4 (open) and 2036Q4 (filled) across all scenarios." loading="lazy" /><figcaption>10-year Treasury yield deviation in 2027Q4 (open) and 2036Q4 (filled) across all scenarios.</figcaption></figure>
+<figure class="chart-fig wide"><img src="figures/06_ten_year_vs_noise.png" alt="Modeled 10-year yield reductions compared against observed Friday-to-Friday Treasury yield moves over the prior two years." loading="lazy" /><figcaption>Modeled 10-year yield reductions compared against observed Friday-to-Friday Treasury yield moves over the prior two years.</figcaption></figure>
+<figure class="chart-fig wide"><img src="figures/07_lit_compare.png" alt="2036 FRB/US rate elasticities per 1pp of debt/GDP and deficit/GDP against commonly cited empirical literature ranges." loading="lazy" /><figcaption>2036 FRB/US rate elasticities per 1pp of debt/GDP and deficit/GDP against commonly cited empirical literature ranges.</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="data-package" class="section-break">
+      <h2>Data Package</h2>
+      <p class="section-lead">Scenario summary tables, annual paths, and links to machine-readable CSV outputs stored in <code>data/</code>.</p>
+      <div class="breakout"><div class="table-wrap">
+<div class="table-header">
+<div class="accent-bar"></div>
+<div class="table-title">10-Year Treasury Yield Effects Across All Variants (bp, Deviation from Baseline)</div>
+<div class="table-subtitle">Compared against U.S. Treasury daily par curve (thru 2026-11-13): 1-yr weekly s.d. = 9.6bp; 13-wk s.d. = 23bp</div>
+</div>
+<table class="booktabs">
+<thead><tr>
+<th>Scenario</th>
+<th class="num">VAR 2027Q4</th>
+<th class="num">VAR 2030Q4</th>
+<th class="num">VAR 2036Q4</th>
+<th class="num">MCE 2027Q4</th>
+<th class="num">MCE 2030Q4</th>
+<th class="num">MCE 2036Q4</th>
+</tr></thead>
+<tbody>
+<tr class="highlight">
+<td>Main (50/50, even)</td>
+<td class="num">-2.5</td>
+<td class="num">-10.5</td>
+<td class="num">-14.3</td>
+<td class="num">-14.6</td>
+<td class="num">-17.5</td>
+<td class="num">-23.9</td>
+</tr>
+<tr>
+<td>Main, Fed holds thru 2028</td>
+<td class="num">+2.0</td>
+<td class="num">-10.0</td>
+<td class="num">-13.8</td>
+<td class="num">-10.9</td>
+<td class="num">-17.4</td>
+<td class="num">-23.3</td>
+</tr>
+<tr>
+<td>3-yr phase-in</td>
+<td class="num">-1.2</td>
+<td class="num">-8.9</td>
+<td class="num">-15.2</td>
+<td class="num">-13.2</td>
+<td class="num">-17.8</td>
+<td class="num">-25.5</td>
+</tr>
+<tr>
+<td>Back-loaded</td>
+<td class="num">-0.6</td>
+<td class="num">-4.9</td>
+<td class="num">-19.0</td>
+<td class="num">-12.2</td>
+<td class="num">-17.4</td>
+<td class="num">-34.5</td>
+</tr>
+<tr>
+<td>Front-loaded</td>
+<td class="num">-3.7</td>
+<td class="num">-13.8</td>
+<td class="num">-11.7</td>
+<td class="num">-16.2</td>
+<td class="num">-17.7</td>
+<td class="num">-18.1</td>
+</tr>
+<tr>
+<td>All purchases</td>
+<td class="num">-3.9</td>
+<td class="num">-15.2</td>
+<td class="num">-17.7</td>
+<td class="num">-19.9</td>
+<td class="num">-22.9</td>
+<td class="num">-28.8</td>
+</tr>
+<tr>
+<td>All personal tax</td>
+<td class="num">-1.3</td>
+<td class="num">-6.3</td>
+<td class="num">-11.4</td>
+<td class="num">-9.9</td>
+<td class="num">-12.7</td>
+<td class="num">-19.7</td>
+</tr>
+<tr>
+<td>Transfers + personal tax</td>
+<td class="num">-1.4</td>
+<td class="num">-7.0</td>
+<td class="num">-12.5</td>
+<td class="num">-11.0</td>
+<td class="num">-14.1</td>
+<td class="num">-21.4</td>
+</tr>
+<tr>
+<td>Purchases + corp. tax</td>
+<td class="num">-2.5</td>
+<td class="num">-10.3</td>
+<td class="num">-13.2</td>
+<td class="num">-13.5</td>
+<td class="num">-16.1</td>
+<td class="num">-21.1</td>
+</tr>
+<tr>
+<td>Main, r* learns</td>
+<td class="num">-2.7</td>
+<td class="num">-12.8</td>
+<td class="num">-18.3</td>
+<td class="num">—</td>
+<td class="num">—</td>
+<td class="num">—</td>
+</tr>
+</tbody></table>
+</div></div>
+<div class="breakout"><div class="table-wrap">
+<div class="table-header">
+<div class="accent-bar"></div>
+<div class="table-title">2036 10-Year Yield Elasticities vs. Published Literature</div>
+<div class="table-subtitle">Literature ranges are standard summary benchmarks; verify against original papers before formal citation</div>
+</div>
+<table class="booktabs">
+<thead><tr>
+<th>Source</th>
+<th class="num">bp / 1pp debt/GDP</th>
+<th class="num">bp / 1pp deficit/GDP</th>
+<th>Notes</th>
+</tr></thead>
+<tbody>
+<tr class="highlight">
+<td>FRB/US (this memo): full range</td>
+<td class="num">2.5–6.9</td>
+<td class="num">18–36</td>
+<td>All scenarios, VAR and MCE, 2036</td>
+</tr>
+<tr class="highlight">
+<td>FRB/US (this memo): main (VAR / MCE)</td>
+<td class="num">3.4 / 4.9</td>
+<td class="num">22 / 31</td>
+<td>50/50 split, even pacing</td>
+</tr>
+<tr>
+<td>CBO: Gamber &amp; Seliski (2019)</td>
+<td class="num">2–3</td>
+<td class="num">n/a</td>
+<td>Basis for CBO rule of thumb</td>
+</tr>
+<tr>
+<td>CBO: Neveu &amp; Schafer (2024)</td>
+<td class="num">2</td>
+<td class="num">n/a</td>
+<td>CBO updated estimate</td>
+</tr>
+<tr>
+<td>Laubach (2009)</td>
+<td class="num">3–4</td>
+<td class="num">20–29</td>
+<td>Projected debt; 5-yr-ahead forward rates</td>
+</tr>
+<tr>
+<td>Engen &amp; Hubbard (2004)</td>
+<td class="num">3</td>
+<td class="num">n/a</td>
+<td>Debt and long-term rates</td>
+</tr>
+<tr>
+<td>Gale &amp; Orszag (2004)</td>
+<td class="num">n/a</td>
+<td class="num">25–35</td>
+<td>Projected-deficit effect</td>
+</tr>
+</tbody></table>
+</div></div>
+<div class="breakout"><div class="table-wrap">
+<div class="table-header">
+<div class="accent-bar"></div>
+<div class="table-title">Vintage Replication Check: July 2026 (frbus_python) vs. October 2026 (frbus_model)</div>
+<div class="table-subtitle">Max deviation across all 19 runs: 0.009pp on trough GDP and 0.5bp on 2036Q4 10-year yield</div>
+</div>
+<table class="booktabs">
+<thead><tr>
+<th>Mode</th>
+<th>Scenario</th>
+<th class="num">GDP Trough Jul (%)</th>
+<th class="num">GDP Trough Oct (%)</th>
+<th class="num">Diff (pp)</th>
+<th class="num">10-yr 2036 Jul (bp)</th>
+<th class="num">10-yr 2036 Oct (bp)</th>
+<th class="num">Diff (bp)</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>MCE</td>
+<td>allspend</td>
+<td class="num">-0.35</td>
+<td class="num">-0.35</td>
+<td class="num">+0.000</td>
+<td class="num">-28.4</td>
+<td class="num">-28.8</td>
+<td class="num">-0.4</td>
+</tr>
+<tr>
+<td>VAR</td>
+<td>allspend</td>
+<td class="num">-0.48</td>
+<td class="num">-0.48</td>
+<td class="num">-0.003</td>
+<td class="num">-17.7</td>
+<td class="num">-17.7</td>
+<td class="num">+0.0</td>
+</tr>
+<tr>
+<td>MCE</td>
+<td>alltax</td>
+<td class="num">-0.02</td>
+<td class="num">-0.02</td>
+<td class="num">+0.002</td>
+<td class="num">-19.3</td>
+<td class="num">-19.7</td>
+<td class="num">-0.3</td>
+</tr>
+<tr>
+<td>VAR</td>
+<td>alltax</td>
+<td class="num">-0.17</td>
+<td class="num">-0.17</td>
+<td class="num">+0.001</td>
+<td class="num">-11.4</td>
+<td class="num">-11.4</td>
+<td class="num">+0.0</td>
+</tr>
+<tr>
+<td>MCE</td>
+<td>backload</td>
+<td class="num">-0.01</td>
+<td class="num">0.00</td>
+<td class="num">+0.009</td>
+<td class="num">-33.9</td>
+<td class="num">-34.5</td>
+<td class="num">-0.5</td>
+</tr>
+<tr>
+<td>VAR</td>
+<td>backload</td>
+<td class="num">-0.36</td>
+<td class="num">-0.35</td>
+<td class="num">+0.005</td>
+<td class="num">-19.0</td>
+<td class="num">-19.0</td>
+<td class="num">+0.1</td>
+</tr>
+<tr>
+<td>MCE</td>
+<td>frontload</td>
+<td class="num">-0.37</td>
+<td class="num">-0.37</td>
+<td class="num">+0.002</td>
+<td class="num">-17.8</td>
+<td class="num">-18.1</td>
+<td class="num">-0.3</td>
+</tr>
+<tr>
+<td>VAR</td>
+<td>frontload</td>
+<td class="num">-0.45</td>
+<td class="num">-0.45</td>
+<td class="num">-0.001</td>
+<td class="num">-11.7</td>
+<td class="num">-11.7</td>
+<td class="num">-0.0</td>
+</tr>
+<tr>
+<td>MCE</td>
+<td>main</td>
+<td class="num">-0.18</td>
+<td class="num">-0.18</td>
+<td class="num">+0.002</td>
+<td class="num">-23.5</td>
+<td class="num">-23.9</td>
+<td class="num">-0.3</td>
+</tr>
+<tr>
+<td>VAR</td>
+<td>main</td>
+<td class="num">-0.29</td>
+<td class="num">-0.29</td>
+<td class="num">-0.001</td>
+<td class="num">-14.3</td>
+<td class="num">-14.3</td>
+<td class="num">+0.0</td>
+</tr>
+<tr>
+<td>MCE</td>
+<td>main_hold</td>
+<td class="num">-0.23</td>
+<td class="num">-0.23</td>
+<td class="num">+0.002</td>
+<td class="num">-22.9</td>
+<td class="num">-23.3</td>
+<td class="num">-0.4</td>
+</tr>
+<tr>
+<td>VAR</td>
+<td>main_hold</td>
+<td class="num">-0.45</td>
+<td class="num">-0.46</td>
+<td class="num">-0.002</td>
+<td class="num">-13.8</td>
+<td class="num">-13.8</td>
+<td class="num">+0.0</td>
+</tr>
+<tr>
+<td>VAR</td>
+<td>main_rstar</td>
+<td class="num">-0.29</td>
+<td class="num">-0.29</td>
+<td class="num">-0.002</td>
+<td class="num">-18.3</td>
+<td class="num">-18.3</td>
+<td class="num">+0.0</td>
+</tr>
+</tbody></table>
+</div></div>
+<div class="breakout"><div class="table-wrap">
+<div class="table-header">
+<div class="accent-bar"></div>
+<div class="table-title">Annual Main Scenario Path (Deviations from Baseline, 2027–2036)</div>
+<div class="table-subtitle">Annual means for GDP, unemployment, employment, and deficit/GDP; Q4 values for core PCE, funds rate, 10-yr yield, and debt/GDP</div>
+</div>
+<table class="booktabs">
+<thead><tr>
+<th>Mode</th>
+<th class="num">Year</th>
+<th class="num">Real GDP (% dev.)</th>
+<th class="num">Unemployment (pp dev.)</th>
+<th class="num">Employment (k jobs)</th>
+<th class="num">Core PCE 4-qtr (pp dev.)</th>
+<th class="num">Fed funds Q4 (pp dev.)</th>
+<th class="num">10-yr Treasury Q4 (bp dev.)</th>
+<th class="num">Deficit/GDP (pp dev.)</th>
+<th class="num">Debt/GDP Q4 (pp dev.)</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>VAR</td>
+<td class="num">2027</td>
+<td class="num">-0.27</td>
+<td class="num">+0.12</td>
+<td class="num">-236.0</td>
+<td class="num">-0.01</td>
+<td class="num">-0.13</td>
+<td class="num">-2.5</td>
+<td class="num">-0.36</td>
+<td class="num">-0.09</td>
+</tr>
+<tr>
+<td>VAR</td>
+<td class="num">2028</td>
+<td class="num">-0.29</td>
+<td class="num">+0.15</td>
+<td class="num">-323.7</td>
+<td class="num">-0.01</td>
+<td class="num">-0.20</td>
+<td class="num">-6.6</td>
+<td class="num">-0.36</td>
+<td class="num">-0.42</td>
+</tr>
+<tr>
+<td>VAR</td>
+<td class="num">2029</td>
+<td class="num">-0.26</td>
+<td class="num">+0.16</td>
+<td class="num">-339.6</td>
+<td class="num">-0.01</td>
+<td class="num">-0.23</td>
+<td class="num">-9.0</td>
+<td class="num">-0.41</td>
+<td class="num">-0.82</td>
+</tr>
+<tr>
+<td>VAR</td>
+<td class="num">2030</td>
+<td class="num">-0.21</td>
+<td class="num">+0.14</td>
+<td class="num">-313.7</td>
+<td class="num">-0.02</td>
+<td class="num">-0.22</td>
+<td class="num">-10.5</td>
+<td class="num">-0.48</td>
+<td class="num">-1.29</td>
+</tr>
+<tr>
+<td>VAR</td>
+<td class="num">2031</td>
+<td class="num">-0.17</td>
+<td class="num">+0.12</td>
+<td class="num">-275.5</td>
+<td class="num">-0.02</td>
+<td class="num">-0.20</td>
+<td class="num">-11.3</td>
+<td class="num">-0.54</td>
+<td class="num">-1.78</td>
+</tr>
+<tr>
+<td>VAR</td>
+<td class="num">2032</td>
+<td class="num">-0.14</td>
+<td class="num">+0.11</td>
+<td class="num">-246.0</td>
+<td class="num">-0.02</td>
+<td class="num">-0.19</td>
+<td class="num">-11.9</td>
+<td class="num">-0.58</td>
+<td class="num">-2.28</td>
+</tr>
+<tr>
+<td>VAR</td>
+<td class="num">2033</td>
+<td class="num">-0.13</td>
+<td class="num">+0.10</td>
+<td class="num">-233.7</td>
+<td class="num">-0.03</td>
+<td class="num">-0.18</td>
+<td class="num">-12.3</td>
+<td class="num">-0.60</td>
+<td class="num">-2.78</td>
+</tr>
+<tr>
+<td>VAR</td>
+<td class="num">2034</td>
+<td class="num">-0.12</td>
+<td class="num">+0.11</td>
+<td class="num">-238.2</td>
+<td class="num">-0.03</td>
+<td class="num">-0.18</td>
+<td class="num">-12.9</td>
+<td class="num">-0.62</td>
+<td class="num">-3.26</td>
+</tr>
+<tr>
+<td>VAR</td>
+<td class="num">2035</td>
+<td class="num">-0.12</td>
+<td class="num">+0.11</td>
+<td class="num">-254.6</td>
+<td class="num">-0.03</td>
+<td class="num">-0.19</td>
+<td class="num">-13.5</td>
+<td class="num">-0.63</td>
+<td class="num">-3.73</td>
+</tr>
+<tr>
+<td>VAR</td>
+<td class="num">2036</td>
+<td class="num">-0.12</td>
+<td class="num">+0.12</td>
+<td class="num">-276.9</td>
+<td class="num">-0.03</td>
+<td class="num">-0.20</td>
+<td class="num">-14.3</td>
+<td class="num">-0.65</td>
+<td class="num">-4.19</td>
+</tr>
+<tr>
+<td>MCE</td>
+<td class="num">2027</td>
+<td class="num">-0.17</td>
+<td class="num">+0.07</td>
+<td class="num">-145.6</td>
+<td class="num">-0.04</td>
+<td class="num">-0.10</td>
+<td class="num">-14.6</td>
+<td class="num">-0.44</td>
+<td class="num">-0.24</td>
+</tr>
+<tr>
+<td>MCE</td>
+<td class="num">2028</td>
+<td class="num">-0.10</td>
+<td class="num">+0.06</td>
+<td class="num">-134.5</td>
+<td class="num">-0.05</td>
+<td class="num">-0.14</td>
+<td class="num">-15.9</td>
+<td class="num">-0.49</td>
+<td class="num">-0.72</td>
+</tr>
+<tr>
+<td>MCE</td>
+<td class="num">2029</td>
+<td class="num">-0.05</td>
+<td class="num">+0.04</td>
+<td class="num">-95.7</td>
+<td class="num">-0.06</td>
+<td class="num">-0.14</td>
+<td class="num">-16.8</td>
+<td class="num">-0.57</td>
+<td class="num">-1.24</td>
+</tr>
+<tr>
+<td>MCE</td>
+<td class="num">2030</td>
+<td class="num">-0.02</td>
+<td class="num">+0.03</td>
+<td class="num">-64.7</td>
+<td class="num">-0.07</td>
+<td class="num">-0.13</td>
+<td class="num">-17.5</td>
+<td class="num">-0.62</td>
+<td class="num">-1.77</td>
+</tr>
+<tr>
+<td>MCE</td>
+<td class="num">2031</td>
+<td class="num">0.00</td>
+<td class="num">+0.02</td>
+<td class="num">-47.0</td>
+<td class="num">-0.07</td>
+<td class="num">-0.13</td>
+<td class="num">-18.3</td>
+<td class="num">-0.66</td>
+<td class="num">-2.29</td>
+</tr>
+<tr>
+<td>MCE</td>
+<td class="num">2032</td>
+<td class="num">+0.01</td>
+<td class="num">+0.02</td>
+<td class="num">-40.2</td>
+<td class="num">-0.07</td>
+<td class="num">-0.13</td>
+<td class="num">-19.2</td>
+<td class="num">-0.68</td>
+<td class="num">-2.82</td>
+</tr>
+<tr>
+<td>MCE</td>
+<td class="num">2033</td>
+<td class="num">+0.02</td>
+<td class="num">+0.02</td>
+<td class="num">-40.5</td>
+<td class="num">-0.07</td>
+<td class="num">-0.13</td>
+<td class="num">-20.2</td>
+<td class="num">-0.70</td>
+<td class="num">-3.34</td>
+</tr>
+<tr>
+<td>MCE</td>
+<td class="num">2034</td>
+<td class="num">+0.03</td>
+<td class="num">+0.02</td>
+<td class="num">-44.8</td>
+<td class="num">-0.08</td>
+<td class="num">-0.14</td>
+<td class="num">-21.3</td>
+<td class="num">-0.72</td>
+<td class="num">-3.86</td>
+</tr>
+<tr>
+<td>MCE</td>
+<td class="num">2035</td>
+<td class="num">+0.04</td>
+<td class="num">+0.02</td>
+<td class="num">-51.1</td>
+<td class="num">-0.08</td>
+<td class="num">-0.15</td>
+<td class="num">-22.5</td>
+<td class="num">-0.74</td>
+<td class="num">-4.38</td>
+</tr>
+<tr>
+<td>MCE</td>
+<td class="num">2036</td>
+<td class="num">+0.05</td>
+<td class="num">+0.03</td>
+<td class="num">-57.8</td>
+<td class="num">-0.08</td>
+<td class="num">-0.15</td>
+<td class="num">-23.9</td>
+<td class="num">-0.76</td>
+<td class="num">-4.90</td>
+</tr>
+</tbody></table>
+</div></div>
+<div class="breakout"><div class="table-wrap">
+<div class="table-header"><div class="accent-bar"></div>
+<div class="table-title">Saved Data Files</div>
+<div class="table-subtitle">Machine-readable tables and quarterly model output paths in this scenario directory</div></div>
+<table class="booktabs">
+<thead><tr><th>File</th><th>Contents</th><th>Format</th></tr></thead><tbody>
+<tr><td><a class="file-link" href="data/summary_table.csv">data/summary_table.csv</a></td><td>Full 19-row scenario summary across VAR, MCE, and VAR r* sensitivity</td><td>CSV</td></tr>
+<tr><td><a class="file-link" href="data/vintage_comparison.csv">data/vintage_comparison.csv</a></td><td>Side-by-side October 2026 vs. July 2026 comparison across all 19 runs</td><td>CSV</td></tr>
+<tr><td><a class="file-link" href="data/annual_summary_main.csv">data/annual_summary_main.csv</a></td><td>Annual macro and fiscal deviations (2027–2036) for VAR and MCE main cases</td><td>CSV</td></tr>
+<tr><td><a class="file-link" href="data/quarterly_paths_main.csv">data/quarterly_paths_main.csv</a></td><td>Quarterly deviations (2026Q1–2036Q4) for main and main_hold in VAR &amp; MCE</td><td>CSV</td></tr>
+<tr><td><a class="file-link" href="data/lit_compare_frbus.csv">data/lit_compare_frbus.csv</a></td><td>FRB/US 2036 yield elasticities per 1pp of debt/GDP and deficit/GDP</td><td>CSV</td></tr>
+<tr><td><a class="file-link" href="data/lit_compare_reference.csv">data/lit_compare_reference.csv</a></td><td>Published literature benchmark ranges (CBO, Laubach, Engen-Hubbard, Gale-Orszag)</td><td>CSV</td></tr>
+<tr><td><a class="file-link" href="data/ten_year_noise.json">data/ten_year_noise.json</a></td><td>U.S. Treasury 10-yr weekly and 13-week volatility statistics</td><td>JSON</td></tr>
+<tr><td><a class="file-link" href="data/run_log.txt">data/run_log.txt</a></td><td>Solver timing, ex-ante/ex-post budget scores, and ELB checks</td><td>TXT</td></tr>
+</tbody></table></div></div>
+    </section>
+
+    <footer class="memo-footer">
+      FRB/US Policy Simulation Memorandum | Data vintage 2026-10 | Replicated in frbus_model
+    </footer>
+  </main>
+</body>
+</html>
